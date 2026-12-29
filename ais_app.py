@@ -7,7 +7,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("LNG AIS Vessel Tracker")
+st.markdown("<h3 style='margin-bottom:5px'>LNG Vessel AIS Dashboard</h3>", unsafe_allow_html=True)
 
 # Load existing HTML
 html_file = "AIS Tracker Master.html"
