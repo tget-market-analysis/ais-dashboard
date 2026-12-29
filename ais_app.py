@@ -3,7 +3,7 @@ import streamlit.components.v1 as components
 import os
 
 st.set_page_config(
-    page_title="AIS Vessel Tracker",
+    page_title="LNG Vessel AIS Dashboard",
     layout="wide"
 )
 
