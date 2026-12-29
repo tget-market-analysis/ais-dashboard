@@ -4,7 +4,6 @@ import os
 
 st.set_page_config(
     page_title="AIS Vessel Tracker",
-    page_icon="🚢",
     layout="wide"
 )
 
