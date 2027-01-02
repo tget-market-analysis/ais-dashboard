@@ -2,12 +2,14 @@ import streamlit as st
 import streamlit.components.v1 as components
 import os
 
+
 st.set_page_config(
     page_title="LNG Vessel AIS Dashboard",
     layout="wide"
 )
 
-st.markdown("<h3 style='margin-bottom:5px'>LNG Vessel AIS Dashboard</h3>", unsafe_allow_html=True)
+today = "30 Nov 2026"
+st.markdown(f"""<h3 style='margin-bottom:5px'>LNG Vessel AIS Dashboard</h3><p style='font-size:14px; color:red; font-weight:bold; margin-top:0px;'>Data updated as of {today}</p>""",unsafe_allow_html=True)
 
 # Load existing HTML
 html_file = "AIS Tracker Master.html"
